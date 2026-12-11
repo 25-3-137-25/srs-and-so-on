@@ -29,9 +29,3 @@
 - Python 3.10 или выше
 - Git
 
-### Установка
-
-1. Клонируйте репозиторий:
-   ```bash
-   git clone <https://github.com/ppsluu/pz8>
-   cd django_auth
